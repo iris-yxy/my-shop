@@ -1,0 +1,98 @@
+/* 页面整体容器，左右布局 */
+.container {
+  display: flex;
+  gap: 40px;
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+/* 左侧图片容器 */
+.imageContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 右侧信息区域 */
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.name {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ef4444;
+}
+
+.priceValue {
+  color: #facc15; /* 黄色，总价感觉 */
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #334155; /* 深灰色 */
+  margin-top: 12px;
+}
+
+/* 操作按钮区域 */
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.addButton {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.addButton:hover {
+  background-color: #2563eb;
+}
+
+.backButton {
+  background-color: #f87171;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.backButton:hover {
+  background-color: #dc2626;
+}
+
+/* 状态提示 */
+.loading, .error {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #64748b;
+}

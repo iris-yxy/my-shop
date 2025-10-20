@@ -1,0 +1,10 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* auto-fit + minmax 保证均匀分布 */
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;   /* 每个格子内的内容居中 */
+  justify-content: center; /* 整个 grid 居中显示 */
+  align-content: start;    /* 内容从顶部开始 */
+  min-height: calc(100vh - 头部高度 - 分页高度); /* 保证最少占满可视高度 */
+}
